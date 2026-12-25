@@ -1,0 +1,55 @@
+name: Bug report
+description: Report something that is broken or behaves incorrectly.
+title: "bug: "
+labels: ["type: bug", "status: needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Do not include secrets, personal email addresses, or absolute machine paths.
+        Report security vulnerabilities privately instead (see SECURITY.md).
+  - type: dropdown
+    id: repo
+    attributes:
+      label: Repository
+      options:
+        - blood-factory
+        - awesome-blood
+        - blood-skills
+        - blood-cages
+        - blood-bench
+        - .github
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+      description: Exact commands, starting from a clean checkout.
+      render: sh
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Observed output
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: blood-version
+    attributes:
+      label: Blood version
+      placeholder: "blood --version"
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, architecture, Python and Clang versions. No hostnames.

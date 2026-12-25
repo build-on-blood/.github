@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="t d">
+  <title id="t">BoB interlocking seal mark</title>
+  <desc id="d">Four flat white ribbons interlocked into a square seal around a centered crimson diamond on matte black.</desc>
+  <rect width="512" height="512" fill="#0A0A0C"/>
+  <g fill="#FAFAFA">
+    <path id="rib" d="M164 88 H424 V140 H216 L164 88 Z M88 88 H140 V348 L88 400 Z"/>
+    <use href="#rib" transform="rotate(90 256 256)"/>
+    <use href="#rib" transform="rotate(180 256 256)"/>
+    <use href="#rib" transform="rotate(270 256 256)"/>
+  </g>
+  <path d="M256 190 L322 256 L256 322 L190 256 Z" fill="#D91E2A"/>
+</svg>

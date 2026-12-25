@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "name": "BoB brand tokens",
+  "color_space": "sRGB hex",
+  "contrast_method": "WCAG 2.x relative luminance contrast ratio",
+  "tokens": {
+    "#0A0A0C": {
+      "hex": "#0A0A0C",
+      "role": "matte black background"
+    },
+    "#141418": {
+      "hex": "#141418",
+      "role": "raised surface / subtle divider"
+    },
+    "#FAFAFA": {
+      "hex": "#FAFAFA",
+      "role": "primary foreground (ribbons, wordmark)"
+    },
+    "#9A9AA4": {
+      "hex": "#9A9AA4",
+      "role": "secondary foreground (tagline, muted text)"
+    },
+    "#D91E2A": {
+      "hex": "#D91E2A",
+      "role": "crimson core (primary accent)"
+    },
+    "#B91622": {
+      "hex": "#B91622",
+      "role": "crimson pressed / hover accent"
+    }
+  },
+  "contrast": [
+    {
+      "foreground": "#FAFAFA",
+      "background": "#0A0A0C",
+      "ratio": 18.95,
+      "wcag_aa_normal_text": true,
+      "wcag_aa_large_text_or_graphics": true
+    },
+    {
+      "foreground": "#9A9AA4",
+      "background": "#0A0A0C",
+      "ratio": 7.1,
+      "wcag_aa_normal_text": true,
+      "wcag_aa_large_text_or_graphics": true
+    },
+    {
+      "foreground": "#D91E2A",
+      "background": "#0A0A0C",
+      "ratio": 3.93,
+      "wcag_aa_normal_text": false,
+      "wcag_aa_large_text_or_graphics": true
+    },
+    {
+      "foreground": "#B91622",
+      "background": "#0A0A0C",
+      "ratio": 3.01,
+      "wcag_aa_normal_text": false,
+      "wcag_aa_large_text_or_graphics": true
+    },
+    {
+      "foreground": "#FAFAFA",
+      "background": "#141418",
+      "ratio": 17.6,
+      "wcag_aa_normal_text": true,
+      "wcag_aa_large_text_or_graphics": true
+    },
+    {
+      "foreground": "#9A9AA4",
+      "background": "#141418",
+      "ratio": 6.59,
+      "wcag_aa_normal_text": true,
+      "wcag_aa_large_text_or_graphics": true
+    },
+    {
+      "foreground": "#D91E2A",
+      "background": "#141418",
+      "ratio": 3.65,
+      "wcag_aa_normal_text": false,
+      "wcag_aa_large_text_or_graphics": true
+    },
+    {
+      "foreground": "#FAFAFA",
+      "background": "#D91E2A",
+      "ratio": 4.83,
+      "wcag_aa_normal_text": true,
+      "wcag_aa_large_text_or_graphics": true
+    },
+    {
+      "foreground": "#0A0A0C",
+      "background": "#D91E2A",
+      "ratio": 3.93,
+      "wcag_aa_normal_text": false,
+      "wcag_aa_large_text_or_graphics": true
+    },
+    {
+      "foreground": "#FAFAFA",
+      "background": "#B91622",
+      "ratio": 6.29,
+      "wcag_aa_normal_text": true,
+      "wcag_aa_large_text_or_graphics": true
+    }
+  ],
+  "marks": {
+    "primary": "brand/bob-mark-1b-pipeline.svg",
+    "alternate": "brand/bob-mark-1c-seal.svg",
+    "banner": "brand/bob-banner-dark.svg",
+    "style": "flat 2D vector geometry only; no gradients, shadows, bevels, or glow"
+  },
+  "clear_space": "Keep clear space around any mark equal to the ribbon thickness (about 10% of the mark width).",
+  "minimum_size": "16 px favicon for the mark; 24 px recommended for UI use."
+}

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/build-on-blood/blood-factory/discussions
+    about: Ask questions, share projects, and propose ideas in Discussions.
+  - name: Security report
+    url: https://github.com/build-on-blood/blood-factory/security/advisories/new
+    about: Report vulnerabilities privately. Do not open a public issue.
+  - name: Organization rules
+    url: https://github.com/build-on-blood/.github/blob/main/ORG-RULES.md
+    about: Branching, naming, topics, labels, releases, licensing, and evidence rules.

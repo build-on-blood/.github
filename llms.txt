@@ -1,0 +1,29 @@
+# Build on Blood (BoB)
+
+> Neutral, open-source infrastructure for the Blood programming language. Motto: Blood in, Blood out.
+
+Blood upstream: https://github.com/anomalyco/blood
+Organization: https://github.com/build-on-blood
+
+## Repositories
+
+- [blood-factory](https://github.com/build-on-blood/blood-factory): spec-to-verified-Blood pipeline, capability gate, reproducible builds, starter templates.
+- [awesome-blood](https://github.com/build-on-blood/awesome-blood): curated directory of Blood repositories, tools, and resources.
+- [blood-skills](https://github.com/build-on-blood/blood-skills): coding-agent skills for Blood 0.0.22.
+- [blood-cages](https://github.com/build-on-blood/blood-cages): caps: [] security cages exported over the C ABI, with manifests and receipts.
+- [blood-bench](https://github.com/build-on-blood/blood-bench): reproducible, hardware-tagged benchmark harness with cross-language correctness checks.
+
+## Rules and community
+
+- [ORG-RULES.md](https://github.com/build-on-blood/.github/blob/main/ORG-RULES.md): branches, repository names, topics, labels, releases, licensing, security hygiene, evidence rules.
+- [labels.json](https://github.com/build-on-blood/.github/blob/main/labels.json): machine-readable label taxonomy.
+- [CONTRIBUTING.md](https://github.com/build-on-blood/.github/blob/main/CONTRIBUTING.md)
+- [SECURITY.md](https://github.com/build-on-blood/.github/blob/main/SECURITY.md): private reports via GitHub Security Advisories or security@build-on-blood.org.
+- [Discussions](https://github.com/build-on-blood/blood-factory/discussions)
+
+## Conventions agents should follow
+
+- Blood 0.0.22 packages are declared in package.blood, which must include an explicit caps: [...] ceiling.
+- Run blood commands inside the package directory.
+- Evidence is labeled MEASURED (hardware, toolchain, repro command) or REPORTED (source URL).
+- Never write secrets, personal paths, or hostnames into repositories or receipts.
