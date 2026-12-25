@@ -1,0 +1,67 @@
+[
+  {
+    "name": "good first issue",
+    "color": "7057ff",
+    "description": "Scoped starter task suitable for a first contribution"
+  },
+  {
+    "name": "help wanted",
+    "color": "008672",
+    "description": "Maintainers are asking for community help on this item"
+  },
+  {
+    "name": "type: template",
+    "color": "1d76db",
+    "description": "Starter template or scaffold change"
+  },
+  {
+    "name": "type: cage",
+    "color": "b60205",
+    "description": "caps: [] security cage (validator, limiter, sanitizer)"
+  },
+  {
+    "name": "type: benchmark",
+    "color": "fbca04",
+    "description": "Benchmark workload, harness, or result submission"
+  },
+  {
+    "name": "type: skill",
+    "color": "5319e7",
+    "description": "Coding-agent skill for Blood"
+  },
+  {
+    "name": "type: docs",
+    "color": "0075ca",
+    "description": "Documentation improvement"
+  },
+  {
+    "name": "type: bug",
+    "color": "d73a4a",
+    "description": "Something is broken or behaves incorrectly"
+  },
+  {
+    "name": "gate: capability",
+    "color": "d91e2a",
+    "description": "Touches capability ceilings, effects, or leak controls"
+  },
+  {
+    "name": "gate: repro",
+    "color": "e99695",
+    "description": "Touches reproducible builds, manifests, or receipts"
+  },
+  {
+    "name": "evidence: measured",
+    "color": "0e8a16",
+    "description": "Includes results measured locally with a repro command"
+  },
+  {
+    "name": "status: needs-triage",
+    "color": "ededed",
+    "description": "Not yet reviewed by a maintainer"
+  },
+  {
+    "name": "status: blocked",
+    "color": "000000",
+    "description": "Waiting on an upstream fix, decision, or dependency"
+  }
+]

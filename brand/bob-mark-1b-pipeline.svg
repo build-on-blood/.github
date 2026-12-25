@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="t d">
+  <title id="t">BoB pipeline mark</title>
+  <desc id="d">Two opposing flat white compiler chevrons framing a centered crimson diamond on matte black.</desc>
+  <rect width="512" height="512" fill="#0A0A0C"/>
+  <g fill="#FAFAFA">
+    <polygon points="200,104 248,104 142,256 248,408 200,408 94,256"/>
+    <polygon points="312,104 264,104 370,256 264,408 312,408 418,256"/>
+  </g>
+  <path d="M256 190 L322 256 L256 322 L190 256 Z" fill="#D91E2A"/>
+</svg>

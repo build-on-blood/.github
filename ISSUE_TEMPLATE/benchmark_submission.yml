@@ -1,0 +1,59 @@
+name: Benchmark submission
+description: Submit a benchmark workload or a measured result.
+title: "bench: "
+labels: ["type: benchmark", "status: needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every number must be labeled MEASURED (with hardware, toolchain, and repro command) or REPORTED (with source URL).
+        Do not include hostnames, personal paths, or secrets.
+  - type: input
+    id: workload
+    attributes:
+      label: Workload
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: Evidence class
+      options:
+        - MEASURED
+        - REPORTED
+    validations:
+      required: true
+  - type: textarea
+    id: correctness
+    attributes:
+      label: Correctness check
+      description: Show that every compared implementation produced the same expected output.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Results
+      description: Median, min, max, run count, and warmups for each implementation.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware and toolchains
+      description: CPU model, logical CPUs, memory, OS, architecture, blood --version, compiler and runtime versions.
+    validations:
+      required: true
+  - type: input
+    id: repro
+    attributes:
+      label: Reproduction command or source URL
+    validations:
+      required: true
+  - type: input
+    id: receipt
+    attributes:
+      label: Result file
+      description: Path to the JSON receipt in the repository, if committed.

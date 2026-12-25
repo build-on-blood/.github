@@ -1,0 +1,60 @@
+name: Template or cage proposal
+description: "Propose a new starter template or a caps: [] security cage."
+title: "proposal: "
+labels: ["status: needs-triage"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Template (blood-factory)
+        - Security cage (blood-cages)
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Proposed name
+      description: Lowercase kebab-case, for example json-depth-guard.
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Purpose
+      description: What does it check, limit, or scaffold, and who would use it?
+    validations:
+      required: true
+  - type: input
+    id: caps
+    attributes:
+      label: Capability ceiling
+      description: "Declared caps in package.blood. Cages must be caps: []."
+      placeholder: "caps: []"
+    validations:
+      required: true
+  - type: dropdown
+    id: emit
+    attributes:
+      label: Artifact type
+      options:
+        - cdylib (C ABI shared library)
+        - exe (command-line binary)
+        - library
+    validations:
+      required: true
+  - type: textarea
+    id: negative-controls
+    attributes:
+      label: Negative controls
+      description: Which unauthorized effects should the compiler reject, and with which diagnostic?
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Verification plan
+      options:
+        - label: blood test passes
+        - label: Dual clean-store build is byte-identical
+        - label: Negative leak controls are compile-blocked with service_wiring
+        - label: MANIFEST.sha256 and build-receipt.json are included
