@@ -62,6 +62,7 @@ Topics are lowercase and hyphenated. Set them under the repository's **About** s
 | `blood-skills` | `blood`, `blood-lang`, `build-on-blood`, `coding-agents`, `capability-security`, `reproducible-builds` |
 | `blood-cages` | `blood`, `blood-lang`, `build-on-blood`, `capability-security`, `reproducible-builds`, `systems-programming` |
 | `blood-bench` | `blood`, `blood-lang`, `build-on-blood`, `benchmarks`, `reproducible-builds` |
+| `blood-wasm` | `blood`, `blood-lang`, `build-on-blood`, `webassembly`, `systems-programming` |
 | `.github` | `blood`, `blood-lang`, `build-on-blood` |
 
 Maintainers review topics when a repository's scope changes. Topics outside this taxonomy may be added only if they are established GitHub topics and a maintainer records the reason in the repository README.

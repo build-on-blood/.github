@@ -12,6 +12,7 @@ Organization: https://github.com/build-on-blood
 - [blood-skills](https://github.com/build-on-blood/blood-skills): coding-agent skills for Blood 0.0.22.
 - [blood-cages](https://github.com/build-on-blood/blood-cages): caps: [] security cages exported over the C ABI, with manifests and receipts.
 - [blood-bench](https://github.com/build-on-blood/blood-bench): reproducible, hardware-tagged benchmark harness with cross-language correctness checks.
+- [blood-wasm](https://github.com/build-on-blood/blood-wasm): WebAssembly target probes, starter templates, and Node.js runtime checks for Blood 0.0.22.
 
 ## Rules and community
 
