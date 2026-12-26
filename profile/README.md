@@ -16,10 +16,10 @@ Every artifact we ship is meant to be checkable: explicit capability ceilings, b
 | --- | --- | --- |
 | [blood-factory](https://github.com/build-on-blood/blood-factory) | Factory | Spec-to-verified-Blood pipeline: capability gate, reproducible builds, and starter templates. |
 | [awesome-blood](https://github.com/build-on-blood/awesome-blood) | Directory | Curated list of Blood repositories, tools, and learning resources. |
-| [blood-skills](https://github.com/build-on-blood/blood-skills) | Agents | Coding-agent skills for writing and verifying Blood 0.0.22 projects. |
+| [blood-skills](https://github.com/build-on-blood/blood-skills) | Agents | Coding-agent skills for writing and verifying Blood 0.0.23 projects. |
 | [blood-cages](https://github.com/build-on-blood/blood-cages) | Security | Drop-in `caps: []` Blood security cages with C ABI exports, manifests, and receipts. |
 | [blood-bench](https://github.com/build-on-blood/blood-bench) | Benchmarks | Reproducible, hardware-tagged benchmark harness with cross-language correctness checks. |
-| [blood-wasm](https://github.com/build-on-blood/blood-wasm) | WebAssembly (R&D) | WebAssembly target probes, starter templates, and Node.js runtime checks for Blood 0.0.22. |
+| [blood-wasm](https://github.com/build-on-blood/blood-wasm) | WebAssembly (R&D) | WebAssembly target probes, starter templates, and Node.js runtime checks for Blood. |
 
 ## Quick start
 
@@ -29,7 +29,7 @@ cd blood-factory
 make verify
 ```
 
-You need Blood `0.0.22`, Clang, and Python 3.10 or newer. See [blood-factory TOOLCHAIN.md](https://github.com/build-on-blood/blood-factory/blob/main/TOOLCHAIN.md).
+You need Blood `0.0.23`, Clang, and Python 3.10 or newer. See [blood-factory TOOLCHAIN.md](https://github.com/build-on-blood/blood-factory/blob/main/TOOLCHAIN.md).
 
 ## Community
 
