@@ -1,3 +1,5 @@
+![Build on Blood](../brand/bob-wordmark-wide.jpg)
+
 <p align="center">
   <img src="../brand/bob-banner-dark.svg" alt="BoB, Build on Blood. Blood in, Blood out." width="100%">
 </p>
