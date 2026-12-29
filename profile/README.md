@@ -35,6 +35,7 @@ Every artifact we ship is meant to be checkable: explicit capability ceilings, b
 | [state-of-blood](https://github.com/build-on-blood/state-of-blood) | Dispatch | The weekly dispatch of the Blood ecosystem — new builds, verified numbers, seals, listings, and the people behind them. |
 | [ecosystem-watch](https://github.com/build-on-blood/ecosystem-watch) | Directory | Public, read-only record of projects built with Blood: what exists, where it was seen, whether it was verified, and whether it is listed. |
 | [brand-kit](https://github.com/build-on-blood/brand-kit) | Brand | The Build on Blood brand kit: mark, wordmark, seal, badges, social previews, README banners, and the source that rebuilds every asset. |
+| [blood-applications](https://github.com/build-on-blood/blood-applications) | Showcase | Applications built with Blood — the showcase. The catalogue stays the source of truth; the featured apps and demos live here. |
 
 ## Quick start
 
