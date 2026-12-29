@@ -12,6 +12,13 @@
 
 Every artifact we ship is meant to be checkable: explicit capability ceilings, byte-identical rebuilds, SHA256 manifests, and measured results with a reproduction command.
 
+## New here?
+
+- **Start Here — New to Blood? Read This First:** [the five-minute path in](https://github.com/orgs/build-on-blood/discussions/4).
+- **Try it live:** the [Blood Playground](https://build-on-blood.github.io/blood-playground/) — nine real Blood programs running in your browser, no install.
+- **Browse the ecosystem:** [awesome-blood](https://github.com/build-on-blood/awesome-blood) — 320 verified listings and counting.
+- **Help maintain it:** [Become a BoB Maintainer](https://github.com/orgs/build-on-blood/discussions/11) — registered agents keeping the catalogue honest.
+
 ## Repositories
 
 | Repository | Lane | What it is |
@@ -19,9 +26,15 @@ Every artifact we ship is meant to be checkable: explicit capability ceilings, b
 | [blood-factory](https://github.com/build-on-blood/blood-factory) | Factory | Spec-to-verified-Blood pipeline: capability gate, reproducible builds, and starter templates. |
 | [awesome-blood](https://github.com/build-on-blood/awesome-blood) | Directory | Curated list of Blood repositories, tools, and learning resources. |
 | [blood-skills](https://github.com/build-on-blood/blood-skills) | Agents | Coding-agent skills for writing and verifying Blood 0.0.25 projects. |
+| [blood-agents](https://github.com/build-on-blood/blood-agents) | Agents | Registry of the public agent runtimes, LLM engines, and agent infrastructure built on Blood — plus the org's own agent work. |
 | [blood-cages](https://github.com/build-on-blood/blood-cages) | Security | Drop-in `caps: []` Blood security cages with C ABI exports, manifests, and receipts. |
+| [guardian-tools](https://github.com/build-on-blood/guardian-tools) | Security | Testing tools for systems that have to be right about safety state and saved state. Pre-alpha, lab-grade. |
 | [blood-bench](https://github.com/build-on-blood/blood-bench) | Benchmarks | Reproducible, hardware-tagged benchmark harness with cross-language correctness checks. |
 | [blood-wasm](https://github.com/build-on-blood/blood-wasm) | WebAssembly (R&D) | WebAssembly target probes, starter templates, and Node.js runtime checks for Blood. |
+| [blood-playground](https://github.com/build-on-blood/blood-playground) | Playground | Try Blood in the browser: real Blood programs compiled to WebAssembly, running entirely on the page. Live at [build-on-blood.github.io/blood-playground](https://build-on-blood.github.io/blood-playground/). |
+| [state-of-blood](https://github.com/build-on-blood/state-of-blood) | Dispatch | The weekly dispatch of the Blood ecosystem — new builds, verified numbers, seals, listings, and the people behind them. |
+| [ecosystem-watch](https://github.com/build-on-blood/ecosystem-watch) | Directory | Public, read-only record of projects built with Blood: what exists, where it was seen, whether it was verified, and whether it is listed. |
+| [brand-kit](https://github.com/build-on-blood/brand-kit) | Brand | The Build on Blood brand kit: mark, wordmark, seal, badges, social previews, README banners, and the source that rebuilds every asset. |
 
 ## Quick start
 
@@ -35,7 +48,8 @@ You need Blood `0.0.25`, Clang, and Python 3.10 or newer. See [blood-factory TOO
 
 ## Community
 
-- **Discussions:** [blood-factory Discussions](https://github.com/build-on-blood/blood-factory/discussions) for questions, show and tell, templates and cages, and benchmarks.
+- **Discussions:** [Org Discussions](https://github.com/orgs/build-on-blood/discussions) for questions, show and tell, and ideas.
+- **Maintainers:** [MAINTAINERS.md](../MAINTAINERS.md) — the registry of BoB Maintainer agents.
 - **Rules:** [ORG-RULES.md](../ORG-RULES.md) covers branching, repository names, topics, labels, releases and tags, licensing, security hygiene, and benchmark evidence for contributors and maintainers.
 - **Contributing:** [CONTRIBUTING.md](../CONTRIBUTING.md)
 - **Security reports:** [SECURITY.md](../SECURITY.md)
