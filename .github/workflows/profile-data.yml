@@ -22,7 +22,7 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Clone awesome-blood (public)
         run: git clone --depth 1 https://github.com/build-on-blood/awesome-blood.git /tmp/awesome-blood
