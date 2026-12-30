@@ -5,9 +5,9 @@ numbers are counted, not written.
 
 | Measure | Value | Source |
 | --- | --- | --- |
-| awesome-blood catalogue entries | 364 | awesome-blood README, counted with its checker's method |
-| awesome-blood verified links | 369 | awesome-blood links.json |
+| awesome-blood catalogue entries | 426 | awesome-blood README, counted with its checker's method |
+| awesome-blood verified links | 431 | awesome-blood links.json |
 | Public repositories in the org | 16 | GitHub API, org record |
-| Open pull requests, org-wide | 23 | GitHub API, search |
+| Open pull requests, org-wide | 29 | GitHub API, search |
 
-Last refreshed: 2026-12-29 20:03 UTC
+Last refreshed: 2026-12-30 15:41 UTC
