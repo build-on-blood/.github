@@ -1,9 +1,13 @@
 name: Profile data
 
-# Keeps the org profile's awesome-blood listing count true, and refreshes
-# ORG-DATA.md with the org's public numbers. Counts come from
-# scripts/count_listings.py, which mirrors awesome-blood's own checker.
-# Runs every 6 hours and on demand. Commits only when a number moved.
+# Keeps the org profile's numbers true: the awesome-blood listing count in
+# profile/README.md, the counter badges in profile/badges/, and ORG-DATA.md.
+# Counts come from scripts/count_stats.py, which mirrors awesome-blood's own
+# checker for the catalogue numbers and counts builders, contributors and
+# commits from links.json and the GitHub API. Runs every 6 hours and on
+# demand. The files it writes are generated numbers only, so it commits
+# them straight to main; the cross-check loop verifies the published
+# numbers independently after the fact.
 
 on:
   schedule:
@@ -12,7 +16,6 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
 
 jobs:
   refresh:
@@ -23,34 +26,38 @@ jobs:
       - name: Clone awesome-blood (public)
         run: git clone --depth 1 https://github.com/build-on-blood/awesome-blood.git /tmp/awesome-blood
 
-      - name: Count listings
+      - name: Count everything
         id: count
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          python3 scripts/count_listings.py /tmp/awesome-blood > /tmp/counts.json
+          python3 scripts/count_stats.py /tmp/awesome-blood build-on-blood > /tmp/counts.json
           cat /tmp/counts.json
-          echo "entries=$(python3 -c 'import json;print(json.load(open("/tmp/counts.json"))["entries"])')" >> "$GITHUB_OUTPUT"
-          echo "links=$(python3 -c 'import json;print(json.load(open("/tmp/counts.json"))["verified_links"])')" >> "$GITHUB_OUTPUT"
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          c = json.load(open("/tmp/counts.json"))
+          for k, v in c.items():
+              print(f"{k}={v}")
+          PY
 
-      - name: Org public numbers
-        id: org
+      - name: Render badges and update ORG-DATA.md and the profile count
+        env:
+          ENTRIES: ${{ steps.count.outputs.entries }}
+          LINKS: ${{ steps.count.outputs.verified_links }}
+          BUILDERS: ${{ steps.count.outputs.builders }}
+          REPOS: ${{ steps.count.outputs.repos }}
+          PRS: ${{ steps.count.outputs.open_prs }}
+          CONTRIBUTORS: ${{ steps.count.outputs.contributors }}
+          COMMITS: ${{ steps.count.outputs.commits }}
         run: |
-          repos=$(curl -s https://api.github.com/orgs/build-on-blood | python3 -c 'import json,sys;print(json.load(sys.stdin)["public_repos"])')
-          echo "repos=$repos" >> "$GITHUB_OUTPUT"
-          prs=$(curl -s "https://api.github.com/search/issues?q=org:build-on-blood+type:pr+state:open" | python3 -c 'import json,sys;print(json.load(sys.stdin)["total_count"])')
-          echo "prs=$prs" >> "$GITHUB_OUTPUT"
-
-      - name: Update profile count and ORG-DATA.md
-        run: |
+          python3 scripts/render_badges.py /tmp/counts.json profile/badges
           python3 - <<'PY'
           import os, re
           from datetime import datetime, timezone
-          entries = os.environ["ENTRIES"]
-          links = os.environ["LINKS"]
-          repos = os.environ["REPOS"]
-          prs = os.environ["PRS"]
+          e = os.environ
           p = "profile/README.md"
           text = open(p).read()
-          new = re.sub(r"\d+ verified listings", f"{entries} verified listings", text, count=1)
+          new = re.sub(r"\d+ verified listings", f"{e['ENTRIES']} verified listings", text, count=1)
           if new != text:
               open(p, "w").write(new)
           stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
@@ -61,39 +68,27 @@ jobs:
 
           | Measure | Value | Source |
           | --- | --- | --- |
-          | awesome-blood catalogue entries | {entries} | awesome-blood README, counted with its checker's method |
-          | awesome-blood verified links | {links} | awesome-blood links.json |
-          | Public repositories in the org | {repos} | GitHub API, org record |
-          | Open pull requests, org-wide | {prs} | GitHub API, search |
+          | awesome-blood catalogue entries | {e['ENTRIES']} | awesome-blood README, counted with its checker's method |
+          | awesome-blood verified links | {e['LINKS']} | awesome-blood links.json |
+          | Builders in the catalogue | {e['BUILDERS']} | unique repo owners across links.json |
+          | Public repositories in the org | {e['REPOS']} | GitHub API, org record |
+          | Contributors to org repos | {e['CONTRIBUTORS']} | GitHub API, distinct human contributors across public repos |
+          | Commits by those contributors | {e['COMMITS']} | GitHub API, summed across public repos |
+          | Open pull requests, org-wide | {e['PRS']} | GitHub API, search |
 
           Last refreshed: {stamp}
           """
           open("ORG-DATA.md", "w").write(data)
           PY
-        env:
-          ENTRIES: ${{ steps.count.outputs.entries }}
-          LINKS: ${{ steps.count.outputs.links }}
-          REPOS: ${{ steps.org.outputs.repos }}
-          PRS: ${{ steps.org.outputs.prs }}
 
-      - name: Open or update the refresh PR if changed
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit generated numbers to main if anything moved
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/README.md ORG-DATA.md
+          git add ORG-DATA.md profile/README.md profile/badges
           if git diff --cached --quiet; then
             echo "No changes."
             exit 0
           fi
-          git checkout -B bot/profile-data
           git commit -m "Profile data: auto-refresh (listings ${{ steps.count.outputs.entries }})"
-          git push -f origin bot/profile-data
-          if gh pr list --head bot/profile-data --state open --json number --jq 'length' | grep -qx '0'; then
-            gh pr create --base main --head bot/profile-data \
-              --title "Profile data: auto-refresh" \
-              --body "Automated refresh from the Profile data workflow: profile listing count and ORG-DATA.md, counted from awesome-blood with its checker's method. Numbers are verified independently by the cross-check loop before merge."
-          else
-            echo "Refresh PR already open; branch updated."
-          fi
+          git push origin main
