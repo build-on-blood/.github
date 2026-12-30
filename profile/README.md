@@ -25,7 +25,7 @@ Every artifact we ship is meant to be checkable: explicit capability ceilings, b
 | --- | --- | --- |
 | [blood-factory](https://github.com/build-on-blood/blood-factory) | Factory | Spec-to-verified-Blood pipeline: capability gate, reproducible builds, and starter templates. |
 | [awesome-blood](https://github.com/build-on-blood/awesome-blood) | Directory | Curated list of Blood repositories, tools, and learning resources. |
-| [blood-skills](https://github.com/build-on-blood/blood-skills) | Agents | Coding-agent skills for writing and verifying Blood 0.0.25 projects. |
+| [blood-skills](https://github.com/build-on-blood/blood-skills) | Agents | Coding-agent skills for writing and verifying Blood projects; see the repository for its supported toolchain. |
 | [blood-agents](https://github.com/build-on-blood/blood-agents) | Agents | Registry of the public agent runtimes, LLM engines, and agent infrastructure built on Blood — plus the org's own agent work. |
 | [blood-cages](https://github.com/build-on-blood/blood-cages) | Security | Drop-in `caps: []` Blood security cages with C ABI exports, manifests, and receipts. |
 | [guardian-tools](https://github.com/build-on-blood/guardian-tools) | Security | Testing tools for systems that have to be right about safety state and saved state. Pre-alpha, lab-grade. |
@@ -45,7 +45,7 @@ cd blood-factory
 make verify
 ```
 
-You need Blood `0.0.25`, Clang, and Python 3.10 or newer. See [blood-factory TOOLCHAIN.md](https://github.com/build-on-blood/blood-factory/blob/main/TOOLCHAIN.md).
+For the factory, use the Blood release and prerequisites specified in [blood-factory TOOLCHAIN.md](https://github.com/build-on-blood/blood-factory/blob/main/TOOLCHAIN.md).
 
 ## Community
 
