@@ -4,6 +4,16 @@
   <img src="../brand/bob-banner-dark.svg" alt="BoB, Build on Blood. Blood in, Blood out." width="100%">
 </p>
 
+<p align="center">
+  <a href="https://github.com/build-on-blood/awesome-blood"><img src="badges/projects.svg" alt="Projects listed"></a>
+  <a href="https://github.com/build-on-blood/awesome-blood/blob/main/links.json"><img src="badges/builders.svg" alt="Builders in the catalogue"></a>
+  <img src="badges/contributors.svg" alt="Contributors to org repos">
+  <img src="badges/commits.svg" alt="Commits across org repos">
+  <a href="https://github.com/orgs/build-on-blood/repositories"><img src="badges/repos.svg" alt="Public repositories"></a>
+</p>
+
+<p align="center"><em>Counted, not written. Refreshed by the <a href="../ORG-DATA.md">Profile data workflow</a>.</em></p>
+
 # BoB — Build on Blood
 
 > **Blood in, Blood out.**
