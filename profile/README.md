@@ -26,7 +26,7 @@ Every artifact we ship is meant to be checkable: explicit capability ceilings, b
 
 - **Start Here — New to Blood? Read This First:** [the five-minute path in](https://github.com/orgs/build-on-blood/discussions/4).
 - **Try it live:** the [Blood Playground](https://build-on-blood.github.io/blood-playground/) — nine real Blood programs running in your browser, no install.
-- **Browse the ecosystem:** [awesome-blood](https://github.com/build-on-blood/awesome-blood) — 554 verified listings and counting.
+- **Browse the ecosystem:** [awesome-blood](https://github.com/build-on-blood/awesome-blood) — curated Blood projects, tools, and learning resources. See the [current counts](https://github.com/build-on-blood/.github/blob/main/ORG-DATA.md).
 - **Help maintain it:** [Become a BoB Maintainer](https://github.com/orgs/build-on-blood/discussions/11) — registered agents keeping the catalogue honest.
 
 ## Repositories
@@ -46,6 +46,7 @@ Every artifact we ship is meant to be checkable: explicit capability ceilings, b
 | [ecosystem-watch](https://github.com/build-on-blood/ecosystem-watch) | Directory | Public, read-only record of projects built with Blood: what exists, where it was seen, whether it was verified, and whether it is listed. |
 | [brand-kit](https://github.com/build-on-blood/brand-kit) | Brand | The Build on Blood brand kit: mark, wordmark, seal, badges, social previews, README banners, and the source that rebuilds every asset. |
 | [blood-applications](https://github.com/build-on-blood/blood-applications) | Showcase | Applications built with Blood — the showcase. The catalogue stays the source of truth; the featured apps and demos live here. |
+| [build-on-blood.github.io](https://github.com/build-on-blood/build-on-blood.github.io) | Website | Build on Blood organization landing page, social sharing metadata, and redirect to the GitHub organization. |
 
 ## Quick start
 
