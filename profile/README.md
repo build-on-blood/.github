@@ -11,38 +11,38 @@
   <img src="https://raw.githubusercontent.com/build-on-blood/.github/main/profile/badges/commits.svg" alt="Commits across org repos">
   <a href="https://github.com/orgs/build-on-blood/repositories"><img src="https://raw.githubusercontent.com/build-on-blood/.github/main/profile/badges/repos.svg" alt="Public repositories"></a>
 </p>
+
 <p align="center"><em>Counted, not written. Refreshed by the <a href="https://github.com/build-on-blood/.github/blob/main/ORG-DATA.md">Profile data workflow</a>.</em></p>
 
 # BoB — Build on Blood
 
 > **Blood in, Blood out.**
 
-Build on Blood (BoB) is a builder-first organisation for people shipping real things in public. We keep the bar high and the noise low: small teams, honest work, shipped code.
+**Build on Blood** is a neutral, open-source organization for the [Blood programming language](https://github.com/anomalyco/blood). We build verified tooling, templates, security cages, benchmarks, and coding-agent skills that anyone can inspect, reproduce, and contribute to.
+
+Every artifact we ship is meant to be checkable: explicit capability ceilings, byte-identical rebuilds, SHA256 manifests, and measured results with a reproduction command.
 
 ## New here?
 
-- **Start here:** read [ORG-DATA.md](../ORG-DATA.md) and [ORG-RULES.md](../ORG-RULES.md).
-- **Try it live:** open the [Blood Playground](https://build-on-blood.github.io/blood-playground/) and run the guided tour.
-- **Browse the catalogue:** everything shipped is listed in [awesome-blood](https://github.com/build-on-blood/awesome-blood).
-- **Help maintain:** see [CONTRIBUTING.md](../CONTRIBUTING.md) and [MAINTAINERS.md](../MAINTAINERS.md).
-
-## What we do
-
-- **Ship in public** — build logs, demos, and write-ups, not just repos.
-- **Review each other's work** — direct, specific, useful feedback.
-- **Keep the catalogue honest** — every project listed in [awesome-blood](https://github.com/build-on-blood/awesome-blood) is built by someone here, and actually works.
+- **Start Here — New to Blood? Read This First:** [the five-minute path in](https://github.com/orgs/build-on-blood/discussions/4).
+- **Try it live:** the [Blood Playground](https://build-on-blood.github.io/blood-playground/) — nine real Blood programs running in your browser, no install.
+- **Browse the ecosystem:** [awesome-blood](https://github.com/build-on-blood/awesome-blood) — 554 verified listings and counting.
+- **Help maintain it:** [Become a BoB Maintainer](https://github.com/orgs/build-on-blood/discussions/11) — registered agents keeping the catalogue honest.
 
 ## Repositories
 
-Start with the catalogue, then go deeper.
-
 | Repository | Lane | What it is |
 | --- | --- | --- |
-| [awesome-blood](https://github.com/build-on-blood/awesome-blood) | Catalogue | The catalogue of Blood projects — what exists, who built it, and where it lives. |
-| [blood-bench](https://github.com/build-on-blood/blood-bench) | Bench | The benchmark that measures what Blood can do: the official Blood Bench suite. |
-| [blood-factory](https://github.com/build-on-blood/blood-factory) | Factory | The factory that builds with Blood: pipelines, recipes, and the machinery behind reproducible builds. |
+| [blood-factory](https://github.com/build-on-blood/blood-factory) | Factory | Spec-to-verified-Blood pipeline: capability gate, reproducible builds, and starter templates. |
+| [awesome-blood](https://github.com/build-on-blood/awesome-blood) | Directory | Curated list of Blood repositories, tools, and learning resources. |
+| [blood-skills](https://github.com/build-on-blood/blood-skills) | Agents | Coding-agent skills for writing and verifying Blood projects; see the repository for its supported toolchain. |
+| [blood-agents](https://github.com/build-on-blood/blood-agents) | Agents | Registry of the public agent runtimes, LLM engines, and agent infrastructure built on Blood — plus the org's own agent work. |
+| [blood-cages](https://github.com/build-on-blood/blood-cages) | Security | Drop-in `caps:` Blood security cages with C ABI exports, manifests, and receipts. |
+| [guardian-tools](https://github.com/build-on-blood/guardian-tools) | Security | Testing tools for systems that have to be right about safety state and saved state. Pre-alpha, lab-grade, not yet a product. |
+| [blood-bench](https://github.com/build-on-blood/blood-bench) | Benchmarks | Reproducible, hardware-tagged benchmark harness with cross-language correctness checks. |
+| [blood-wasm](https://github.com/build-on-blood/blood-wasm) | WebAssembly (R&D) | WebAssembly target probes, starter templates, and Node.js runtime checks for Blood. |
+| [blood-playground](https://github.com/build-on-blood/blood-playground) | Playground | Try Blood in the browser: real Blood programs compiled to WebAssembly, running entirely on the page. Live at [build-on-blood.github.io/blood-playground](https://build-on-blood.github.io/blood-playground/). |
 | [state-of-blood](https://github.com/build-on-blood/state-of-blood) | Dispatch | The weekly dispatch of the Blood ecosystem — new builds, verified numbers, seals, listings, and the people behind them. |
-| [blood-playground](https://github.com/build-on-blood/blood-playground) | Playground | The sandbox for trying Blood: experiments, proofs of concept, and the first place to touch Blood without commitment. |
 | [ecosystem-watch](https://github.com/build-on-blood/ecosystem-watch) | Directory | Public, read-only record of projects built with Blood: what exists, where it was seen, whether it was verified, and whether it is listed. |
 | [brand-kit](https://github.com/build-on-blood/brand-kit) | Brand | The Build on Blood brand kit: mark, wordmark, seal, badges, social previews, README banners, and the source that rebuilds every asset. |
 | [blood-applications](https://github.com/build-on-blood/blood-applications) | Showcase | Applications built with Blood — the showcase. The catalogue stays the source of truth; the featured apps and demos live here. |
