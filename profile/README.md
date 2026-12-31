@@ -37,8 +37,8 @@ Every artifact we ship is meant to be checkable: explicit capability ceilings, b
 | [awesome-blood](https://github.com/build-on-blood/awesome-blood) | Directory | Curated list of Blood repositories, tools, and learning resources. |
 | [blood-skills](https://github.com/build-on-blood/blood-skills) | Agents | Coding-agent skills for writing and verifying Blood projects; see the repository for its supported toolchain. |
 | [blood-agents](https://github.com/build-on-blood/blood-agents) | Agents | Registry of the public agent runtimes, LLM engines, and agent infrastructure built on Blood — plus the org's own agent work. |
-| [blood-cages](https://github.com/build-on-blood/blood-cages) | Security | Drop-in `caps:` Blood security cages with C ABI exports, manifests, and receipts. |
-| [guardian-tools](https://github.com/build-on-blood/guardian-tools) | Security | Testing tools for systems that have to be right about safety state and saved state. Pre-alpha, lab-grade, not yet a product. |
+| [blood-cages](https://github.com/build-on-blood/blood-cages) | Security | Drop-in `caps: []` Blood security cages with C ABI exports, manifests, and receipts. |
+| [guardian-tools](https://github.com/build-on-blood/guardian-tools) | Security | Testing tools for systems that have to be right about safety state and saved state. |
 | [blood-bench](https://github.com/build-on-blood/blood-bench) | Benchmarks | Reproducible, hardware-tagged benchmark harness with cross-language correctness checks. |
 | [blood-wasm](https://github.com/build-on-blood/blood-wasm) | WebAssembly (R&D) | WebAssembly target probes, starter templates, and Node.js runtime checks for Blood. |
 | [blood-playground](https://github.com/build-on-blood/blood-playground) | Playground | Try Blood in the browser: real Blood programs compiled to WebAssembly, running entirely on the page. Live at [build-on-blood.github.io/blood-playground](https://build-on-blood.github.io/blood-playground/). |
