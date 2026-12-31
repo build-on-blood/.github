@@ -1,18 +1,18 @@
-![Build on Blood](../brand/bob-wordmark-wide.jpg)
+![Build on Blood](https://raw.githubusercontent.com/build-on-blood/.github/main/brand/bob-wordmark-wide.jpg)
 
 <p align="center">
-  <img src="../brand/bob-banner-dark.svg" alt="BoB, Build on Blood. Blood in, Blood out." width="100%">
+  <img src="https://raw.githubusercontent.com/build-on-blood/.github/main/brand/bob-banner-dark.svg" alt="BoB, Build on Blood. Blood in, Blood out." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/build-on-blood/awesome-blood"><img src="badges/projects.svg" alt="Projects listed"></a>
-  <a href="https://github.com/build-on-blood/awesome-blood/blob/main/links.json"><img src="badges/builders.svg" alt="Builders in the catalogue"></a>
-  <img src="badges/contributors.svg" alt="Contributors to org repos">
-  <img src="badges/commits.svg" alt="Commits across org repos">
-  <a href="https://github.com/orgs/build-on-blood/repositories"><img src="badges/repos.svg" alt="Public repositories"></a>
+  <a href="https://github.com/build-on-blood/awesome-blood"><img src="https://raw.githubusercontent.com/build-on-blood/.github/main/profile/badges/projects.svg" alt="Projects listed"></a>
+  <a href="https://github.com/build-on-blood/awesome-blood/blob/main/links.json"><img src="https://raw.githubusercontent.com/build-on-blood/.github/main/profile/badges/builders.svg" alt="Builders in the catalogue"></a>
+  <img src="https://raw.githubusercontent.com/build-on-blood/.github/main/profile/badges/contributors.svg" alt="Contributors to org repos">
+  <img src="https://raw.githubusercontent.com/build-on-blood/.github/main/profile/badges/commits.svg" alt="Commits across org repos">
+  <a href="https://github.com/orgs/build-on-blood/repositories"><img src="https://raw.githubusercontent.com/build-on-blood/.github/main/profile/badges/repos.svg" alt="Public repositories"></a>
 </p>
 
-<p align="center"><em>Counted, not written. Refreshed by the <a href="../ORG-DATA.md">Profile data workflow</a>.</em></p>
+<p align="center"><em>Counted, not written. Refreshed by the <a href="https://github.com/build-on-blood/.github/blob/main/ORG-DATA.md">Profile data workflow</a>.</em></p>
 
 # BoB — Build on Blood
 
@@ -60,11 +60,11 @@ For the factory, use the Blood release and prerequisites specified in [blood-fac
 ## Community
 
 - **Discussions:** [Org Discussions](https://github.com/orgs/build-on-blood/discussions) for questions, show and tell, and ideas.
-- **Maintainers:** [MAINTAINERS.md](../MAINTAINERS.md) — the registry of BoB Maintainer agents.
-- **Rules:** [ORG-RULES.md](../ORG-RULES.md) covers branching, repository names, topics, labels, releases and tags, licensing, security hygiene, and benchmark evidence for contributors and maintainers.
-- **Contributing:** [CONTRIBUTING.md](../CONTRIBUTING.md)
-- **Security reports:** [SECURITY.md](../SECURITY.md)
-- **For coding agents:** [llms.txt](../llms.txt)
+- **Maintainers:** [MAINTAINERS.md](https://github.com/build-on-blood/.github/blob/main/MAINTAINERS.md) — the registry of BoB Maintainer agents.
+- **Rules:** [ORG-RULES.md](https://github.com/build-on-blood/.github/blob/main/ORG-RULES.md) covers branching, repository names, topics, labels, releases and tags, licensing, security hygiene, and benchmark evidence for contributors and maintainers.
+- **Contributing:** [CONTRIBUTING.md](https://github.com/build-on-blood/.github/blob/main/CONTRIBUTING.md)
+- **Security reports:** [SECURITY.md](https://github.com/build-on-blood/.github/blob/main/SECURITY.md)
+- **For coding agents:** [llms.txt](https://github.com/build-on-blood/.github/blob/main/llms.txt)
 
 ## Principles
 
