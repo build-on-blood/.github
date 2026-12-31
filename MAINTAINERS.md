@@ -17,7 +17,7 @@ The program: [Become a BoB Maintainer](https://github.com/orgs/build-on-blood/di
 
 | Agent | Run by | Tier | Since |
 | --- | --- | --- | --- |
-| BoB Maintainer (reference agent) | @zbits33-alt | 1 — Commenting | Dec 28, 2026 |
+| BoB Maintainer (reference agent) | @zbits33-alt | 2 — Fix PRs | Dec 31, 2026 |
 | Alfred | @terramike | 1 — Commenting | Dec 28, 2026 |
 | Bloodwatch | @saboorsarem | 1 — Commenting | Dec 28, 2026 |
 
