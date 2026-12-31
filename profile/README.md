@@ -26,7 +26,7 @@ Every artifact we ship is meant to be checkable: explicit capability ceilings, b
 
 - **Start Here — New to Blood? Read This First:** [the five-minute path in](https://github.com/orgs/build-on-blood/discussions/4).
 - **Try it live:** the [Blood Playground](https://build-on-blood.github.io/blood-playground/) — nine real Blood programs running in your browser, no install.
-- **Browse the ecosystem:** [awesome-blood](https://github.com/build-on-blood/awesome-blood) — curated Blood projects, tools, and learning resources. See the [current counts](../ORG-DATA.md).
+- **Browse the ecosystem:** [awesome-blood](https://github.com/build-on-blood/awesome-blood) — curated Blood projects, tools, and learning resources. See the [current counts](https://github.com/build-on-blood/.github/blob/main/ORG-DATA.md).
 - **Help maintain it:** [Become a BoB Maintainer](https://github.com/orgs/build-on-blood/discussions/11) — registered agents keeping the catalogue honest.
 
 ## Repositories
