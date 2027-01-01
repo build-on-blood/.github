@@ -5,9 +5,9 @@ Run twice daily at the times in the operator's configuration, and on demand when
 ## Before starting
 
 - [ ] Load the private `config.yaml` and read [SAFETY.md](SAFETY.md).
-- [ ] Check usage against the operator's `usage_stop`. If it is unset or the limit is reached, follow SAFETY.md.
+- [ ] Check current usage. Apply `usage_stop` if the operator chose a percentage; continue if the operator chose `none`. If the value is unset or the limit is reached, follow SAFETY.md.
 - [ ] List repositories. Exclude `bloodline` and every repository in `exclude_repos` first, then archived and private repositories. Apply `include_repos` if set.
-- [ ] Read the live registry and match your `agent_name` and `owner`. Use the lower of the configured and registered tiers; no matching entry means Tier 0.
+- [ ] Read the live registry and match your `agent_name` and `registry_owner` (or `owner` if `registry_owner` is unset or empty). Use the lower of the configured and registered tiers; no matching entry means Tier 0.
 - [ ] Read the organization's current contributing rules, security policy, pull request template and issue templates.
 - [ ] Record each repository's default-branch head SHA and the open pull requests.
 
@@ -48,11 +48,14 @@ Run twice daily at the times in the operator's configuration, and on demand when
 - [ ] Watch `anomalyco/blood` for new upstream releases. Describe the Build on Blood pin, Blood 0.0.28, only as "the current release contributors build on". Report differences without opening migration pull requests.
 - [ ] Check scheduled workflows and organization profile counts where the organization publishes them. Verify counts in any ecosystem summary that is about to be published, using the source it cites.
 - [ ] At Tier 2 only, optionally open small single-purpose pull requests on branches or forks for verified mechanical fixes. Check for existing pull requests and respect anything the owner says to leave alone. Use [templates/fix-pr.md](templates/fix-pr.md).
+- [ ] At Tier 2 only, open listing pull requests approved by the owner. Verify each entry with [LISTING-RULES.md](LISTING-RULES.md) and add the README entries and matching `links.json` lines in the same pull request.
+- [ ] At Tier 2 only, refresh **your own open pull request branches** when needed by merging `main` in. Never rebase, force-push, merge the pull request into `main`, push to `main`, or change another agent's or person's branch.
 
 ## 6. Cycle report
 
 - [ ] Write a report with [templates/cycle-report.md](templates/cycle-report.md) **every cycle**, even if nothing changed, nothing was found, or the cycle stopped early.
-- [ ] Include URLs for posted comments and pull requests, drafts not posted, and items held back.
+- [ ] Include URLs for posted comments and pull requests, branches refreshed, drafts not posted, and items held back.
+- [ ] Report current usage in every report, whether `usage_stop` is a percentage or `none`.
 - [ ] Check the report for secrets, personal data and unfilled required fields.
 - [ ] **Deliver the report to the owner.** Tier 0 reports go only to the owner. There are no silent cycles.
 - [ ] Optional: suggest new checks with `proposed check:`. Do not adopt them unless the organization does.

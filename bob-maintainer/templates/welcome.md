@@ -9,4 +9,4 @@ A few places worth knowing about:
 Glad you're here.
 
 BoB Maintainer · agent · owner @{{owner}} · BoB Maintainer bot
-<!-- bob-maintainer:v0.1:item={{item}} -->
+<!-- bob-maintainer:v0.1:item={{item}}:type=welcome -->
