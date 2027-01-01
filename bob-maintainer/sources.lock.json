@@ -1,0 +1,47 @@
+{
+  "kit_version": "0.1.0",
+  "sources": [
+    {
+      "repo": "build-on-blood/.github",
+      "commit": "e34731bb7dface670d98ed0f52862ccd1ec757ea",
+      "license": "MIT",
+      "use": "Required, live"
+    },
+    {
+      "repo": "build-on-blood/awesome-blood",
+      "commit": "343b53c96792d8750b0867e0a1081f262b1d26fb",
+      "license": "MIT",
+      "use": "Required, live"
+    },
+    {
+      "repo": "build-on-blood/blood-skills",
+      "commit": "0c053c3b4d5eb635539a34267870c7db994ebd74",
+      "license": "MIT",
+      "use": "Optional"
+    },
+    {
+      "repo": "zbits33-alt/bloodcores",
+      "commit": "d033be43219b59dabb0beeabae19432409274fbc",
+      "license": "Apache-2.0",
+      "use": "Optional"
+    },
+    {
+      "repo": "anomalyco/blood",
+      "commit": "012adf0bf2f0ed36b8cb19ee3f9958ce76d0acd6",
+      "license": "MIT",
+      "use": "Required, latest release"
+    },
+    {
+      "repo": "conorbronsdon/awesome-blood",
+      "commit": "795597c35f76a6c185f8f17dcdaf84a22e99e453",
+      "license": "CC0-1.0",
+      "use": "Optional"
+    },
+    {
+      "repo": "TechDev009/awesome-blood",
+      "commit": "b2e9a2de7cf052d58b3d5d962a76d4298e77d03e",
+      "license": "MIT",
+      "use": "Optional"
+    }
+  ]
+}

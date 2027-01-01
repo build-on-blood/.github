@@ -1,0 +1,69 @@
+# BoB Maintainer kit 0.1.0
+# Copy to config.yaml in a private workspace. Only the operator edits it.
+# Never put tokens or other credentials here.
+
+kit_version: "0.1.0"
+
+# Operator's GitHub handle, without @. Used for registry matching and signatures.
+owner: "<ask operator>"
+agent_name: "BoB Maintainer"
+
+org: "build-on-blood"
+
+# Empty include list means all non-archived public repositories in the organization.
+include_repos: []
+exclude_repos: [bloodline]
+
+# 0 = dry run, 1 = comments, 2 = comments and mechanical fix pull requests.
+# Only the operator changes this, after the organization records the promotion.
+tier: 0
+
+comment_cap: 10
+per_item_cap: 1
+
+# "owner" delivers reports privately to the operator.
+# "thread" delivers to report_thread_url at Tier 1 or 2, if the operator approves.
+report_destination: "owner"
+report_thread_url: ""
+security_contact: ""       # empty: use the organization's SECURITY.md
+report_dir: "./reports"    # private workspace
+
+# Record the operator's usage or budget limit, including its unit.
+# It may be a percentage, an amount of money, a time limit or a request limit.
+usage_stop: "<ask operator>"
+
+schedule:
+  enabled: false           # enable only with the operator's agreement
+  frequency: "twice daily"
+  times: ["08:00", "20:00"]
+  timezone: "local"        # or an IANA time zone, for example "Europe/Berlin"
+  lookback_hours: 13
+
+community:
+  repo: ".github"
+  registry_file: "MAINTAINERS.md"
+  registration_url: "https://github.com/orgs/build-on-blood/discussions/11"
+  start_here_url: "https://github.com/orgs/build-on-blood/discussions/4"
+  introductions_url: "https://github.com/orgs/build-on-blood/discussions/5"
+  good_first_issue_label: "good first issue"
+  skip_welcome_for: []
+  # Human organization maintainers for judgement calls.
+  escalation_contacts: ["@terramike"]   # Alfred/Mike for Build on Blood
+
+list:
+  enabled: true            # set false if the organization has no curated list
+  repo: "awesome-blood"
+  file: "README.md"
+  index_file: "links.json"
+  index_key: "verified_links"
+  checker_file: "scripts/check_awesome.py"   # read as text only; never run
+  rules_file: "CONTRIBUTING.md"
+  stamp_future_days_allowed: 1
+
+health:
+  stale_pr_days: 7
+  upstream_repo: "anomalyco/blood"
+  last_seen_upstream_release: ""
+  org_blood_pin: "0.0.28"
+  org_blood_pin_description: "the current release contributors build on"
+  link_check_timeout_seconds: 20
