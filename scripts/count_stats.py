@@ -11,14 +11,13 @@ Superset of count_listings.py. Counts, from an awesome-blood checkout:
 
 And, from the GitHub API for the org's public repos:
   - repos: public repository count (org record)
-  - open_prs: open pull requests, org-wide (search API, unauthenticated
-    method kept from the original workflow so the series stays comparable)
+  - open_prs: open pull requests, org-wide (search API, limited to public
+    repositories so the series stays comparable)
   - contributors: distinct human (type "User") contributor accounts
     across the org's public repos
   - commits: those contributors' commit counts, summed
 
-GH_TOKEN is used only for the per-repo contributors calls (rate limits);
-the org record and PR search stay unauthenticated on purpose.
+GH_TOKEN is used for all GitHub API calls (rate limits).
 
 Usage: count_stats.py <awesome-blood checkout> [org]
 Prints one JSON object to stdout.
@@ -29,6 +28,8 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -36,6 +37,8 @@ ENTRY = re.compile(r"^- \[([^\]]+)\]\(([^)]+)\) - (.+)$")
 REPO_LINK = re.compile(r"^https://github\.com/([^/]+)/[^/]+")
 
 API = "https://api.github.com"
+MAX_ATTEMPTS = 4
+MAX_RETRY_WAIT = 60
 
 
 def api(path: str, token: str | None) -> object:
@@ -44,8 +47,43 @@ def api(path: str, token: str | None) -> object:
     req.add_header("User-Agent", "bob-profile-data")
     if token:
         req.add_header("Authorization", f"Bearer {token}")
-    with urllib.request.urlopen(req) as resp:
-        return json.load(resp)
+    for attempt in range(MAX_ATTEMPTS):
+        try:
+            with urllib.request.urlopen(req) as resp:
+                return json.load(resp)
+        except urllib.error.HTTPError as err:
+            headers = err.headers
+            rate_limited = err.code == 429
+            if err.code == 403:
+                body = err.read().decode("utf-8", errors="replace").lower()
+                text = f"{err.reason} {body}".lower()
+                rate_limited = (
+                    "rate limit" in text
+                    or "abuse detection" in text
+                    or (headers is not None and (
+                        headers.get("X-RateLimit-Remaining") == "0"
+                        or headers.get("Retry-After") is not None
+                    ))
+                )
+            if attempt == MAX_ATTEMPTS - 1 or not (rate_limited or 500 <= err.code <= 599):
+                raise
+            delay = float(2 ** (attempt + 1))
+            if headers is not None:
+                try:
+                    retry_after = headers.get("Retry-After")
+                    if retry_after is not None:
+                        delay = max(delay, float(retry_after))
+                    elif rate_limited and headers.get("X-RateLimit-Remaining") == "0":
+                        reset = headers.get("X-RateLimit-Reset")
+                        if reset is not None:
+                            delay = max(delay, float(reset) - time.time() + 1)
+                except ValueError:
+                    pass
+            err.close()
+            if delay > MAX_RETRY_WAIT:
+                raise
+            time.sleep(delay)
+    raise RuntimeError("unreachable")
 
 
 def catalogue(root: Path) -> dict:
@@ -73,9 +111,9 @@ def catalogue(root: Path) -> dict:
 
 
 def org_numbers(org: str, token: str | None) -> dict:
-    record = api(f"/orgs/{org}", None)
+    record = api(f"/orgs/{org}", token)
     repos = record["public_repos"]
-    search = api(f"/search/issues?q=org:{org}+type:pr+state:open", None)
+    search = api(f"/search/issues?q=org:{org}+type:pr+state:open+is:public", token)
     open_prs = search["total_count"]
 
     repo_list = api(f"/orgs/{org}/repos?per_page=100&type=public", token)
