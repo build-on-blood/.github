@@ -5,12 +5,12 @@ numbers are counted, not written.
 
 | Measure | Value | Source |
 | --- | --- | --- |
-| awesome-blood catalogue entries | 554 | awesome-blood README, counted with its checker's method |
-| awesome-blood verified links | 559 | awesome-blood links.json |
-| Builders in the catalogue | 345 | unique repo owners across links.json |
+| awesome-blood catalogue entries | 599 | awesome-blood README, counted with its checker's method |
+| awesome-blood verified links | 605 | awesome-blood links.json |
+| Builders in the catalogue | 382 | unique repo owners across links.json |
 | Public repositories in the org | 16 | GitHub API, org record |
-| Contributors to org repos | 27 | GitHub API, distinct human contributors across public repos |
-| Commits by those contributors | 295 | GitHub API, summed across public repos |
-| Open pull requests, org-wide | 36 | GitHub API, search |
+| Contributors to org repos | 41 | GitHub API, distinct human contributors across public repos |
+| Commits by those contributors | 405 | GitHub API, summed across public repos |
+| Open pull requests, org-wide | 46 | GitHub API, search |
 
-Last refreshed: 2026-12-31 02:01 UTC
+Last refreshed: 2027-01-01 05:57 UTC
