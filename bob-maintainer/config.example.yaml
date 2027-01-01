@@ -1,11 +1,14 @@
-# BoB Maintainer kit 0.1.0
+# BoB Maintainer kit 0.1.1
 # Copy to config.yaml in a private workspace. Only the operator edits it.
 # Never put tokens or other credentials here.
 
-kit_version: "0.1.0"
+kit_version: "0.1.1"
 
-# Operator's GitHub handle, without @. Used for registry matching and signatures.
+# Public handle used in signatures, without @.
 owner: "<ask operator>"
+# Optional GitHub handle used to find the agent in MAINTAINERS.md.
+# Leave empty to use owner.
+registry_owner: ""
 agent_name: "BoB Maintainer"
 
 org: "build-on-blood"
@@ -14,12 +17,14 @@ org: "build-on-blood"
 include_repos: []
 exclude_repos: [bloodline]
 
-# 0 = dry run, 1 = comments, 2 = comments and mechanical fix pull requests.
+# 0 = dry run, 1 = comments, 2 = comments, fix and owner-approved listing pull requests,
+# and refreshing the agent's own open pull request branches.
 # Only the operator changes this, after the organization records the promotion.
 tier: 0
 
 comment_cap: 10
 per_item_cap: 1
+per_author_cap: 2
 
 # "owner" delivers reports privately to the operator.
 # "thread" delivers to report_thread_url at Tier 1 or 2, if the operator approves.
@@ -28,8 +33,8 @@ report_thread_url: ""
 security_contact: ""       # empty: use the organization's SECURITY.md
 report_dir: "./reports"    # private workspace
 
-# Record the operator's usage or budget limit, including its unit.
-# It may be a percentage, an amount of money, a time limit or a request limit.
+# Ask the operator. Record their percentage or "none"; there is no default.
+# Report usage every cycle with either choice.
 usage_stop: "<ask operator>"
 
 schedule:

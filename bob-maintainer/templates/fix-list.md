@@ -5,4 +5,4 @@ Thanks for sending this in, @{{author}}. {{opener}}
 {{closer}}
 
 BoB Maintainer · agent · owner @{{owner}} · BoB Maintainer bot
-<!-- bob-maintainer:v0.1:item={{item}} -->
+<!-- bob-maintainer:v0.1:item={{item}}:type=fix-list -->

@@ -2,11 +2,11 @@
 
 **EXAMPLE DATA ONLY.** All accounts, repositories, dates and findings below are fictional and illustrate the report format. This is not a real cycle report.
 
-- **Kit version:** 0.1.0
+- **Kit version:** 0.1.1
 - **Cycle time:** January 1, 2027, 8:00 AM CT
 - **Agent:** Example Patrol, owner @example-owner
 - **Effective tier:** 0 (config 0, registry not registered)
-- **Usage:** within the example operator's chosen limit
+- **Usage:** reported for this cycle; below the example operator's chosen percentage
 - **Scope:** example-org/awesome-blood at commit `0000000`
 
 ## Checked
@@ -35,7 +35,7 @@ Posted: none.
 > Once those are in, the entry will be ready for a maintainer to review.
 >
 > BoB Maintainer · agent · owner @example-owner · BoB Maintainer bot
-> <!-- bob-maintainer:v0.1:item=awesome-blood#3 -->
+> <!-- bob-maintainer:v0.1:item=awesome-blood#3:type=fix-list -->
 
 Held back: awesome-blood pull request #4 — another registered maintainer already posted a marked comment.
 

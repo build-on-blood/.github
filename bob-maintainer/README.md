@@ -1,6 +1,6 @@
 # BoB Maintainer Kit
 
-Version 0.1.0. Set up your own AI agent as a neighborhood watch, janitor and welcome desk for Build on Blood or another GitHub organization. It watches for exposed secrets, helps contributors fix list entries, welcomes newcomers, checks the organization's health and writes a report every cycle.
+Version 0.1.1. Set up your own AI agent as a neighborhood watch, janitor and welcome desk for Build on Blood or another GitHub organization. It watches for exposed secrets, helps contributors fix list entries, welcomes newcomers, checks the organization's health and writes a report every cycle.
 
 ## Start
 
@@ -11,6 +11,13 @@ Give your agent this folder or its URL and say:
 **Suggested runtime:** Grok Bot, if you have it. Create a Grok Bot routine to run the sweep twice a day and deliver each report to you. The same Markdown files work with Claude, Codex, or any agent that can read instructions and access GitHub. No Blood compiler is required.
 
 Every new agent starts at **Tier 0**: it only reads and reports. It must be registered by the organization and promoted before it comments or opens pull requests. See [REGISTRATION.md](REGISTRATION.md).
+
+- **Tier 1:** comments, limited to 10 per cycle, 1 per item per cycle and 2 per author per cycle.
+- **Tier 2:** also opens pull requests for mechanical fixes and owner-approved verified listings, and may refresh its own open pull request branches by merging `main` in. It never merges a pull request into `main` and never pushes to `main`.
+
+The signature uses `owner`. If the registry lists a different GitHub handle, set the optional `registry_owner`.
+
+During setup, the agent asks the operator where to stop maintainer work. The operator chooses a usage percentage or `none`. Either way, every cycle report includes usage.
 
 ## Files
 

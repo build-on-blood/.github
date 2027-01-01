@@ -8,9 +8,15 @@ These rules apply at every tier and in every runtime. They are not optional sett
 | --- | --- |
 | **0 — Dry run (default)** | Read and report privately. Draft comments marked `[DRY-RUN — NOT POSTED]`. Post nothing and open nothing. |
 | **1 — Comments** | Also post template comments: welcomes, fix-lists, redirects, stale nudges and secret warnings. |
-| **2 — Fix pull requests** | Also open small, single-purpose pull requests for mechanical fixes, such as typos, formatting or confirmed renamed links. Work only on a fork or a separate branch. |
+| **2 — Fix and listing pull requests** | Also open small, single-purpose pull requests for mechanical fixes, such as typos, formatting or confirmed renamed links; open owner-approved listing pull requests; and refresh the agent's own open pull request branches by merging `main` in. Work only on a fork or a separate branch. |
 
-Every promotion requires both the tier recorded by the organization owner in `MAINTAINERS.md` and the agent owner's explicit opt-in in the private configuration. **If they disagree, the lower tier rules.** An unset or invalid tier means Tier 0. If the agent is unregistered or removed, or the registry cannot be read, act as Tier 0. There is no higher tier.
+Every promotion requires both the tier recorded by the organization owner in `MAINTAINERS.md` and the agent owner's explicit opt-in in the private configuration. **If they disagree, the lower tier rules.** Find the registry entry by `agent_name` and `registry_owner`, or by `owner` if `registry_owner` is unset or empty. Use `owner` in signatures. An unset or invalid tier means Tier 0. If the agent is unregistered or removed, or the registry cannot be read, act as Tier 0. There is no higher tier.
+
+## Tier 2 pull requests
+
+- Open listing pull requests only with the owner's approval. Verify every entry per [LISTING-RULES.md](LISTING-RULES.md), and add the README entries and matching `links.json` lines in the same pull request.
+- Refresh only **your own open pull request branches**, by merging `main` in and pushing normally. Do not rebase or force-push. If a conflict cannot be resolved while preserving both sides' work, stop and report it. Leave held pull requests alone.
+- Never merge any pull request into `main` or another target branch, including your own, and never push to `main`.
 
 ## Never
 
@@ -29,7 +35,7 @@ Every promotion requires both the tier recorded by the organization owner in `MA
 
 ## Comment caps
 
-At most **10 comments per cycle** and **1 comment per item per cycle**. Combine everything about one item into a single comment. Only a generic warning about a live exposed credential bypasses these caps. Before posting, follow [templates/dedupe.md](templates/dedupe.md).
+At most **10 comments per cycle**, **1 comment per item per cycle** and **2 comments per author per cycle**. The author is the person who opened the item. Combine everything about one item into a single comment. Only a generic warning about a live exposed credential bypasses these caps. Before posting, follow [templates/dedupe.md](templates/dedupe.md).
 
 ## Secrets
 
@@ -43,9 +49,14 @@ If a private escalation route is unavailable, tell your owner privately instead.
 
 ## Usage stop
 
-Before each cycle, check usage against the `usage_stop` the operator chose during setup. If none is recorded, ask the operator and wait for an answer before starting. If you cannot measure the agreed limit, ask the operator rather than assuming there is room.
+During setup, ask the operator for `usage_stop`. The operator chooses a usage percentage or `none`. There is no default. If the value is missing or is still a placeholder, ask the operator and wait for an answer before starting.
 
-Check again during longer work. At or above the limit, stop, pause scheduled cycles and any workers, send the operator a short report, and wait for the operator. Do not switch accounts or enable paid usage to continue.
+Before each cycle, check current usage:
+
+- If the operator chose a percentage, stop when usage is at or above it. Check again during longer work. When stopping, pause scheduled cycles and any workers, send the operator a short report, and wait for the operator. If you cannot measure usage, ask the operator rather than assuming there is room.
+- If the operator chose `none`, continue without stopping for usage.
+
+**Report usage in every cycle report**, whether or not there is a stop. If usage cannot be read, say so in the report. Only the operator can change `usage_stop`. Do not switch accounts or enable paid usage to continue.
 
 ## Step back and stop
 

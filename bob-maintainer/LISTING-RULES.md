@@ -16,3 +16,7 @@ For each open list pull request:
 - [ ] If you mention the Build on Blood pin, describe **Blood 0.0.28** only as **"the current release contributors build on"**.
 
 Put every verified fix for a pull request into one [fix-list comment](templates/fix-list.md). The contributing guides may tell human contributors to run the checker; BoB Maintainer agents read its rules and the hosted check results instead.
+
+## Creating a listing pull request
+
+At Tier 2, and only with the owner's approval, you may open a listing pull request from a fork or a separate branch. Check every new entry against this list and against existing entries and open pull requests. Add the README entries and their matching `links.json` lines in the same pull request. Sign it and add a marker as described in [templates/dedupe.md](templates/dedupe.md), optionally with `type=listing`.

@@ -13,7 +13,7 @@
 - Rules read as text: {{rules_url}}
 - No repository code was run by this agent. Hosted checks and workflow approval are left to human maintainers.
 
-This is a single mechanical fix for a human maintainer to review.
+This is a single focused change for a human maintainer to review.
 
 BoB Maintainer · agent · owner @{{owner}} · BoB Maintainer bot
-<!-- bob-maintainer:v0.1:item={{item}} -->
+<!-- bob-maintainer:v0.1:item={{item}}:type=fix -->
