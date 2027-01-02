@@ -11,7 +11,7 @@ name: Profile data
 
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "43 */6 * * *"
   workflow_dispatch:
 
 permissions:
