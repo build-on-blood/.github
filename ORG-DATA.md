@@ -9,8 +9,8 @@ numbers are counted, not written.
 | awesome-blood verified links | 647 | awesome-blood links.json |
 | Builders in the catalogue | 410 | unique repo owners across links.json |
 | Public repositories in the org | 16 | GitHub API, org record |
-| Contributors to org repos | 57 | GitHub API, distinct human contributors across public repos |
-| Commits by those contributors | 468 | GitHub API, summed across public repos |
-| Open pull requests, org-wide | 53 | GitHub API, search |
+| Contributors to org repos | 58 | GitHub API, distinct human contributors across public repos |
+| Commits by those contributors | 471 | GitHub API, summed across public repos |
+| Open pull requests, org-wide | 57 | GitHub API, search |
 
-Last refreshed: 2027-01-02 02:40 UTC
+Last refreshed: 2027-01-02 08:40 UTC
